@@ -242,10 +242,10 @@ function Character.SetUpVRParts(self: Character): ()
         },
     }
 
-    --Force IKControl when AnimationConstraints is active.
-    if not self.Motors.Neck:IsA("Motor6D") then
-        self.UseIKControl = true
-    end
+    --Force IKControl when AnimationConstraints are active.
+    --if not self.Motors.Neck:IsA("Motor6D") then
+    --    self.UseIKControl = true
+    --end
 
     --Add the missing attachments that not all rigs have.
     if not self.Attachments.RightFoot.RightFootAttachment then
